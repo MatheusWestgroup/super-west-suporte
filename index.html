@@ -5,31 +5,96 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Suporte — Super West</title>
   <style>
+    * {
+      box-sizing: border-box;
+    }
+
     body {
-      max-width: 700px;
-      margin: 60px auto;
-      padding: 24px;
-      font: 18px/1.6 Arial, sans-serif;
+      margin: 0;
+      padding: 48px 20px;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
       color: #18243a;
       background: #f4f7fb;
     }
-    a { color: #005bcc; }
+
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(24, 36, 58, 0.08);
+    }
+
+    h1 {
+      margin-top: 0;
+      line-height: 1.2;
+    }
+
+    h2 {
+      margin-top: 32px;
+      font-size: 22px;
+    }
+
+    a {
+      color: #005bcc;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid #dde3ed;
+      font-size: 14px;
+      color: #526078;
+    }
+
+    @media (max-width: 480px) {
+      main {
+        padding: 24px;
+      }
+    }
   </style>
 </head>
 <body>
-  <h1>Suporte — Super West</h1>
-  <p>Precisa de ajuda ou encontrou um problema no jogo?</p>
-  <p>
-    Entre em contato:
-    <a href="mailto:westprime@westgroup.global">
-      westprime@westgroup.global
-    </a>
-  </p>
-  <p>
-    Ao relatar um problema, informe o modelo do aparelho,
-    a versão do sistema e o que aconteceu.
-    Se possível, envie uma captura de tela.
-  </p>
-  <p>Responsável: WEST GROUP TREINAMENTOS INDUSTRIAIS LTDA</p>
+  <main>
+    <h1>Suporte — Super West</h1>
+
+    <p>
+      Precisa de ajuda ou encontrou um problema no jogo?
+      Entre em contato com nossa equipe.
+    </p>
+
+    <h2>Fale conosco</h2>
+
+    <p>
+      E-mail de suporte:
+      <a href="mailto:westprime@westgroup.global">
+        westprime@westgroup.global
+      </a>
+    </p>
+
+    <h2>Como relatar um problema</h2>
+
+    <p>Para ajudar na análise, inclua na mensagem:</p>
+
+    <ul>
+      <li>Modelo do celular ou tablet.</li>
+      <li>Versão do sistema operacional.</li>
+      <li>Versão do jogo instalada.</li>
+      <li>Descrição do problema e em qual cena aconteceu.</li>
+      <li>Captura de tela, se possível.</li>
+    </ul>
+
+    <p>
+      Você também pode enviar sugestões e comentários
+      sobre sua experiência com o Super West.
+    </p>
+
+    <footer>
+      Responsável: WEST GROUP TREINAMENTOS INDUSTRIAIS LTDA
+    </footer>
+  </main>
 </body>
 </html>
